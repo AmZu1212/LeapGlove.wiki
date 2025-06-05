@@ -7,7 +7,8 @@ The **LeapGlove Project** aims to repurpose the [LucidGloves](https://github.com
 
 This initiative focuses on creating an affordable, human-computer interaction interface for the LeapHand.
 
-> **Note**: The project is finished. Check this wiki's pages in-order to follow along and to build the LeapGlove.
+> **Note:** For a complete step-by-step build guide, see the [LeapGlove Wiki](https://github.com/AmZu1212/LeapGlove/wiki/01_Welcome). Or alternatively, you can scroll down on this page.
+
 
 
 # Objectives
