@@ -19,3 +19,10 @@ The LeapGlove Project builds on:
 
 - **LucidGloves Prototype 4:** [GitHub Repository](https://github.com/LucidVR/lucidgloves)
 - **LeapHand:** [Official Website](https://v1.leaphand.com/)
+
+
+
+<div align="center">
+  <h1>The LeapGlove Project</h1>
+  <img src="https://github.com/user-attachments/assets/d99663a5-5f14-471e-bad9-8e396a9287bb" alt="LeapGlove" width="600"/>
+</div>
