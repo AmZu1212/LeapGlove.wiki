@@ -5,3 +5,18 @@ The **LeapGlove Project** aims to repurpose the [LucidGloves](https://github.com
 This initiative focuses on creating an affordable, human-computer interaction interface for the LeapHand.
 
 > **Note**: This project is currently in progress. Comprehensive documentation will be provided at a later date.
+
+
+# Objectives
+
+- Repurpose the LucidGloves to function as controllers for the LeapHand.
+- Retain the haptic feedback features of the LucidGloves.
+- Provide an affordable and accessible solution for LeapHand control.
+
+# Sources
+
+The LeapGlove Project builds on:
+
+- **LucidGloves Prototype 4:** [GitHub Repository](https://github.com/LucidVR/lucidgloves)
+- **LeapHand:** [Official Website](https://v1.leaphand.com/)
+
