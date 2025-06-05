@@ -9,7 +9,7 @@
   Each subfolder contains a `README` file specifying which parts to print and how many of each are needed.
 
 - **Printing Tips:**  
-  - Use PLA or PETG for strength and reliability.
+  - Use PLA+ or PETG for strength and reliability.
   - Recommended infill: at least 20% for durability.
   - Some parts may require supports (snug supports are recommended for all the sliding parts. For the rest use *snug* supports).
   - Test-fit parts before final assembly.
