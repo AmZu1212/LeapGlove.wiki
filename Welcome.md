@@ -1,4 +1,7 @@
-# The LeapGlove Project
+<div align="center">
+  <h1>The LeapGlove Project</h1>
+  <img src="https://github.com/user-attachments/assets/d99663a5-5f14-471e-bad9-8e396a9287bb" alt="LeapGlove" width="600"/>
+</div>
 
 The **LeapGlove Project** aims to repurpose the [LucidGloves](https://github.com/LucidVR/lucidgloves) to control the [LeapHand](https://v1.leaphand.com/) while retaining the haptic feedback capabilities of the glove.
 
@@ -22,7 +25,3 @@ The LeapGlove Project builds on:
 
 
 
-<div align="center">
-  <h1>The LeapGlove Project</h1>
-  <img src="https://github.com/user-attachments/assets/d99663a5-5f14-471e-bad9-8e396a9287bb" alt="LeapGlove" width="600"/>
-</div>
