@@ -1,15 +1,8 @@
 In order to build the LeapGlove, you will need to buy some parts, and some tools if you don't own some already. We wouldn't recommend this project as a beginner friendly one, and re-creation attempts are better kept for more experienced "makers".
 
 
-
 > **You will also need a LeapHand already built. See:**  
 > [LeapHand Website & CAD Files](https://v1.leaphand.com/leap_cad)
-
-> **See also:**  
-> [Lucas's original parts list](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Parts-List)
-
-
-
 
 
 # Tools Needed
@@ -26,9 +19,15 @@ In order to build the LeapGlove, you will need to buy some parts, and some tools
 
 
 
-The hardware needed is listed here, or alternatively you can check lucas's hardware list. 
-Just be sure to use an `esp32-wroom-32` and not an arduino nano. [Lucas's original parts list](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Parts-List)
+
 # Required Hardware
+
+The hardware needed is listed here, or alternatively you can check lucas's hardware list. 
+Just be sure to use an `esp32-wroom-32` and not an arduino nano.
+
+> **See also:**  
+> [Lucas's original parts list](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Parts-List)
+
 
 | Image | Part                      | Recommended Model/Notes                        | Buy Link                     |
 |-------|---------------------------|-----------------------------------------------|------------------------------|
