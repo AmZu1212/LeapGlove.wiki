@@ -22,3 +22,25 @@ The LeapGlove Project builds on:
 
 - **LucidGloves Prototype 4:** [GitHub Repository](https://github.com/LucidVR/lucidgloves)
 - **LeapHand:** [Official Website](https://v1.leaphand.com/)
+
+
+
+## Contact Us
+For any questions, feel free to reach out:
+- **Emails**: zuabiamir@gmail.com , liz.dushkin@gmail.com
+
+
+
+## Project Objectives
+- Repurpose the LucidGloves to function as controllers for the LeapHand.
+- Retain the haptic feedback features of the LucidGloves.
+- Provide an affordable and accessible solution for LeapHand control.
+
+---
+
+## Project Status
+This project is finished. Unfortunately we fell abit short of our expected implementation due to the physical design of the mechanism, and due to the latency the servo motors have.
+As a leap hand controller, the gloves supports general finger motion, except fine grain movement and splay movement. And for the hapttiic, it was unfortunately impossible to implement a realtime transmition of haptics, so we created haptic presets from 0% to 90%, so it can be demo'ed if anyone wishes to see how it may feel. 
+
+---
+  
