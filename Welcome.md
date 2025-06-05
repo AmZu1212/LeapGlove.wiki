@@ -1,4 +1,4 @@
-# LeapGlove Project
+# The LeapGlove Project
 
 The **LeapGlove Project** aims to repurpose the [LucidGloves](https://github.com/LucidVR/lucidgloves) to control the [LeapHand](https://v1.leaphand.com/) while retaining the haptic feedback capabilities of the glove.
 
