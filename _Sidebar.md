@@ -1,6 +1,0 @@
-- Parts List
-- 3D Printing Tips
-- Assembly Guide
-- Electrical Connections
-- Setting Up The Firmware
-- How to Wear and Use The LeapGlove
