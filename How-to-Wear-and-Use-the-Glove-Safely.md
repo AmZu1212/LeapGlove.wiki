@@ -17,17 +17,3 @@
    This sets the motor’s “zero” point. Please refer to the image and gif below:
 
    <img src="https://github.com/user-attachments/assets/b3c7d500-4104-4469-a516-5af31faa5246" alt="Motor Tail Placement" width="300"/>
-   
-   GIF of how it should look like:
-   <img src="https://github.com/user-attachments/assets/e2f44b70-f850-4cbf-b12a-898178204774" alt="Motor Tail Placement GIF" width="300"/>
-
-
-
-### Operation Safety
-
-- **Always have your hand fully open when changing haptic presets.**  
-  - Not doing so may cause the servo tail to hit the brake screw and dislodge it, ruining the haptic mechanism.
-- **If you have tracking issues:**  
-  - Ropes aren’t tight enough. Re-tighten and recalibrate.
-- **If you have haptics issues (servos don’t stop hand movement):**  
-  - Glove material is too flexible, or servos are misaligned. Re-align as above.
